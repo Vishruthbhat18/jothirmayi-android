@@ -1,0 +1,8 @@
+<?xml version="1.0" encoding="utf-8"?>
+<resources>
+    <color name="vedic_maroon">#5b1a14</color>
+    <color name="vedic_maroon_dark">#44120e</color>
+    <color name="vedic_parchment">#faf3e7</color>
+    <color name="vedic_surface">#fffdf8</color>
+    <color name="vedic_gold">#d9a441</color>
+</resources>
